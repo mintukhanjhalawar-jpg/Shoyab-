@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shoyab Official</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f2f2f2;
+}
+header{
+    background:#111;
+    color:white;
+    padding:30px 15px;
+    text-align:center;
+}
+header h1{
+    margin:0;
+}
+header p{
+    color:#ccc;
+}
+section{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:10px;
+}
+button{
+    background:#ff0000;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    font-size:16px;
+    border-radius:6px;
+    cursor:pointer;
+}
+button:hover{
+    opacity:0.9;
+}
+footer{
+    background:#111;
+    color:#aaa;
+    text-align:center;
+    padding:15px;
+}
+a{
+    color:#ff0000;
+    text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Shoyab</h1>
+    <p>Daily Vlogs | Lifestyle | Learning Coding</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>
+        Main Shoyab hoon. Main daily vlogs banata hoon aur
+        coding aur AI seekh raha hoon. Ye meri personal website hai
+        jahan tum mujhe follow kar sakte ho.
+    </p>
+</section>
+
+<section>
+    <h2>My YouTube Channel</h2>
+    <p>
+        Mere daily life vlogs aur real stories ke liye
+        YouTube channel subscribe karo.
+    </p>
+    <a href="https://youtube.com" target="_blank">
+        <button>Visit My YouTube</button>
+    </a>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p>Email: shoyab@gmail.com</p>
+    <button>Message Me</button>
+</section>
+
+<footer>
+    <p>© 2025 Shoyab | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
